@@ -1,7 +1,6 @@
 # 🚀 Secure Landing Zone
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Security Scan IaC](https://github.com/username/Secure-Landing-Zone/actions/workflows/security-scan.yml/badge.svg)](https://github.com/username/Secure-Landing-Zone/actions/workflows/security-scan.yml)
 
 This repository serves as a Proof of Concept (PoC) demonstrating how to use [Trivy](https://trivy.dev/) to scan Terraform Infrastructure as Code (IaC) for security vulnerabilities within a CI/CD pipeline.
 
