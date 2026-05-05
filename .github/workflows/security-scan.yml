@@ -1,16 +1,27 @@
 name: "Security Scan IaC"
 
-on: [push, pull_request]
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+
+permissions:
+  contents: read
 
 jobs:
-  tfsec:
+  trivy:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout del código
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
-      - name: Ejecutar Tfsec
-        uses: aquasecurity/tfsec-action@v1.0.0
+      - name: Ejecutar Trivy
+        uses: aquasecurity/trivy-action@0.28.0
         with:
-          # Si encuentra errores, el build fallará (soft_fail: false)
-          soft_fail: false
+          scan-type: 'config'
+          hide-progress: true
+          exit-code: '1'
+          format: 'table'
+          # Filtrar por severidad alta y crítica para evitar bloqueos por advertencias menores
+          severity: 'HIGH,CRITICAL'
