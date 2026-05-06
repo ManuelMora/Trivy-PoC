@@ -1,5 +1,4 @@
-# 🚀 Secure Landing Zone
-
+# 🚀 Trivy PoC
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 This repository serves as a Proof of Concept (PoC) demonstrating how to use [Trivy](https://trivy.dev/) to scan Terraform Infrastructure as Code (IaC) for security vulnerabilities within a CI/CD pipeline.
